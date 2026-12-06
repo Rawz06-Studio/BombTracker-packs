@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/Rawz06-Studio/BombTracker/main/schemas/preset.schema.json
+name: Twilight Princess + Keys
+arrangement:
+  row: [tp, keys]

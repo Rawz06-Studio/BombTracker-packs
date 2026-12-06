@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/Rawz06-Studio/BombTracker/main/schemas/game.schema.json
+name: Twilight Princess
+files: [items, keys, bugs, compact, sheets]
+
+lists:
+  # The name of a dungeon, written under its reward.
+  dungeon-labels:
+    show: { at: down, shift: { down: 2 }, font_size: 14 }
+    values:
+      - { id: forest, label: Forest }
+      - { id: mine, label: Mine }
+      - { id: lakebed, label: Lakebed }
+      - { id: grounds, label: Grounds }
+      - { id: ruins, label: Ruins }
+      - { id: time, label: Time }
+      - { id: sky, label: Sky }
+      - { id: twilight, label: Twilight }
+  # Where a Mirror Shard was found, in the Compact layout.
+  shard-dungeons:
+    show: { at: down, shift: { down: 3 }, font_size: 11 }
+    values:
+      - { id: unknown, label: "????" }
+      - { id: forest, label: FRST }
+      - { id: mine, label: MINE }
+      - { id: lakebed, label: LAKE }
+      - { id: grounds, label: AG }
+      - { id: ruins, label: RUINS }
+      - { id: time, label: TOT }
+      - { id: sky, label: SKY }
+      - { id: twilight, label: TWLT }

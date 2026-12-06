@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/Rawz06-Studio/BombTracker/main/schemas/layout.schema.json
+# The keys page of the template by LinSoraK, to add next to the tracker for keysanity.
+name: Keys
+game: tp
+theme: tp
+background: tp-keys
+
+place:
+  - { item: forest-small-keys, style: counter }
+  - forest-boss-key
+  - { item: mine-small-keys, style: counter }
+  - mine-key-shards
+  - { item: lakebed-small-keys, style: counter }
+  - lakebed-boss-key
+  - { item: grounds-small-keys, style: counter }
+  - grounds-boss-key
+  - { item: ruins-small-keys, style: counter }
+  - ruins-bedroom-key
+  - ordon-pumpkin
+  - ordon-goat-cheese
+  - { item: time-small-keys, style: counter }
+  - time-boss-key
+  - { item: sky-small-keys, style: counter }
+  - sky-boss-key
+  - { item: twilight-small-keys, style: counter }
+  - twilight-boss-key
+  - { item: castle-small-keys, style: counter }
+  - castle-boss-key

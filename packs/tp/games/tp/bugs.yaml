@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/Rawz06-Studio/BombTracker/main/schemas/game-file.schema.json
+# The golden bugs for Agitha, each male and female.
+items:
+  bugs-box:
+    name: Golden Bugs
+  ant-male: Male Ant
+  ant-female: Female Ant
+  mantis-male: Male Mantis
+  mantis-female: Female Mantis
+  butterfly-male: Male Butterfly
+  butterfly-female: Female Butterfly
+  phasmid-male: Male Phasmid
+  phasmid-female: Female Phasmid
+  dayfly-male: Male Dayfly
+  dayfly-female: Female Dayfly
+  stag-beetle-male: Male Stag Beetle
+  stag-beetle-female: Female Stag Beetle
+  ladybug-male: Male Ladybug
+  ladybug-female: Female Ladybug
+  grasshopper-male: Male Grasshopper
+  grasshopper-female: Female Grasshopper
+  beetle-male: Male Beetle
+  beetle-female: Female Beetle
+  pill-bug-male: Male Pill Bug
+  pill-bug-female: Female Pill Bug
+  snail-male: Male Snail
+  snail-female: Female Snail
+  dragonfly-male: Male Dragonfly
+  dragonfly-female: Female Dragonfly

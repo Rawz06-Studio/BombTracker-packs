@@ -1,0 +1,53 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/Rawz06-Studio/BombTracker/main/schemas/background.schema.json
+# The frame of the Twilight Princess template by LinSoraK, and where each item goes.
+image: tp-background
+size: 474x628
+slots:
+  fishing-rod:       { x: 27, y: 29, size: 65 }
+  slingshot:         { x: 97, y: 29, size: 65 }
+  lantern:           { x: 168, y: 29, size: 65 }
+  gale-boomerang:    { x: 240, y: 29, size: 65 }
+  bottle:            { x: 311, y: 29, size: 65 }
+  bomb:              { x: 27, y: 244, size: 65 }
+  iron-boots:        { x: 27, y: 100, size: 65 }
+  heros-bow:         { x: 97, y: 100, size: 65 }
+  clawshot:          { x: 168, y: 100, size: 65 }
+  spinner:           { x: 240, y: 100, size: 65 }
+  water-bomb:        { x: 97, y: 244, size: 65 }
+  ball-and-chain:    { x: 27, y: 172, size: 65 }
+  dominion-rod:      { x: 97, y: 172, size: 65 }
+  hawkeye:           { x: 168, y: 172, size: 65 }
+  renados-letter:    { x: 240, y: 172, size: 65 }
+  bomb-bag:          { x: 168, y: 244, size: 65 }
+  giant-bomb-bag:    { x: 240, y: 244, size: 65 }
+  poe-scent:         { x: 27, y: 317, size: 65 }
+  reekfish-scent:    { x: 97, y: 317, size: 65 }
+  medicine-scent:    { x: 168, y: 317, size: 65 }
+  vessel-of-light:   { x: 168, y: 463, size: 65 }
+  golden-wolf:       { x: 311, y: 389, size: 65 }
+  hidden-skills:     { x: 240, y: 389, size: 65 }
+  ancient-sky-book:  { x: 240, y: 463, size: 65 }
+  poe-souls:         { x: 311, y: 463, size: 65 }
+  ordon-shield:      { x: 27, y: 534, size: 65 }
+  hylian-shield:     { x: 97, y: 534, size: 65 }
+  wooden-sword:      { x: 27, y: 463, size: 65 }
+  master-sword:      { x: 97, y: 463, size: 65 }
+  aurus-memo:        { x: 27, y: 389, size: 65 }
+  asheis-sketch:     { x: 97, y: 389, size: 65 }
+  keys-box:          { x: 311, y: 317, size: 65 }
+  desert-key:        { x: 311, y: 244, size: 65 }
+  shadow-crystal:    { x: 311, y: 100, size: 65 }
+  wallet:            { x: 311, y: 172, size: 65 }
+  heros-clothes:     { x: 168, y: 534, size: 65 }
+  zora-armor:        { x: 240, y: 534, size: 65 }
+  magic-armor:       { x: 311, y: 534, size: 65 }
+  bugs-box:          { x: 240, y: 317, size: 65 }
+  forest-reward:     { x: 381, y: 29, size: 65 }
+  mine-reward:       { x: 381, y: 100, size: 65 }
+  lakebed-reward:    { x: 381, y: 172, size: 65 }
+  grounds-reward:    { x: 381, y: 244, size: 65 }
+  ruins-reward:      { x: 381, y: 317, size: 65 }
+  time-reward:       { x: 381, y: 389, size: 65 }
+  sky-reward:        { x: 381, y: 463, size: 65 }
+  twilight-reward:   { x: 381, y: 534, size: 65 }
+  go-mode:           { x: 168, y: 389, size: 65 }

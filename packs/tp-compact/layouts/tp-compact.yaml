@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/Rawz06-Studio/BombTracker/main/schemas/layout.schema.json
+# The Compact TP tracker by ZorroDisco, for streams and restreams.
+name: TP Compact
+game: tp
+theme: compact
+background: tp-compact
+
+place:
+  - fishing-rod
+  - slingshot
+  - lantern
+  - gale-boomerang
+  - iron-boots
+  - heros-bow
+  - { item: bomb-bag, style: counter }
+  - clawshot
+  - spinner
+  - ball-and-chain
+  - dominion-rod
+  - ancient-sky-book
+  - { item: poe-souls, style: counter }
+  - wooden-statue
+  - sword
+  - zora-armor
+  - magic-armor
+  - shield
+  - wallet
+  - aurus-memo
+  - asheis-sketch
+  - coro-key
+  - mirror-shard-1
+  - mirror-shard-2
+  - mirror-shard-3
+  - mirror-shard-4

@@ -1,0 +1,75 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/Rawz06-Studio/BombTracker/main/schemas/game-file.schema.json
+# Dungeon keys, for keysanity. Counts from the template by LinSoraK, to check
+# against the randomizer version used in races.
+items:
+  keys-box:
+    name: Keys
+  forest-small-keys:
+    name: Forest Temple Small Keys
+    image: small-key
+    counter: { max: 4 }
+  forest-boss-key:
+    name: Forest Temple Boss Key
+    image: boss-key
+  mine-small-keys:
+    name: Goron Mines Small Keys
+    image: small-key
+    counter: { max: 3 }
+  mine-key-shards:
+    name: Goron Mines Key Shards
+    image: mine-key-shard-1
+    steps:
+      - { name: Key Shard 1, image: mine-key-shard-1, text: "1" }
+      - { name: Key Shard 2, image: mine-key-shard-2, text: "2" }
+      - { name: Goron Mines Boss Key, image: mine-boss-key }
+  lakebed-small-keys:
+    name: Lakebed Temple Small Keys
+    image: small-key
+    counter: { max: 3 }
+  lakebed-boss-key:
+    name: Lakebed Temple Boss Key
+    image: boss-key
+  grounds-small-keys:
+    name: Arbiter's Grounds Small Keys
+    image: small-key
+    counter: { max: 5 }
+  grounds-boss-key:
+    name: Arbiter's Grounds Boss Key
+    image: boss-key
+  ruins-small-keys:
+    name: Snowpeak Ruins Small Keys
+    image: small-key
+    counter: { max: 4 }
+  ruins-bedroom-key:
+    name: Snowpeak Ruins Bedroom Key
+    image: bedroom-key
+  ordon-pumpkin: Ordon Pumpkin
+  ordon-goat-cheese: Ordon Goat Cheese
+  time-small-keys:
+    name: Temple of Time Small Keys
+    image: small-key
+    counter: { max: 3 }
+  time-boss-key:
+    name: Temple of Time Boss Key
+    image: boss-key
+  sky-small-keys:
+    name: City in the Sky Small Keys
+    image: small-key
+    counter: { max: 1 }
+  sky-boss-key:
+    name: City in the Sky Boss Key
+    image: boss-key
+  twilight-small-keys:
+    name: Palace of Twilight Small Keys
+    image: small-key
+    counter: { max: 7 }
+  twilight-boss-key:
+    name: Palace of Twilight Boss Key
+    image: boss-key
+  castle-small-keys:
+    name: Hyrule Castle Small Keys
+    image: small-key
+    counter: { max: 3 }
+  castle-boss-key:
+    name: Hyrule Castle Boss Key
+    image: boss-key

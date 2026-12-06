@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/Rawz06-Studio/BombTracker/main/schemas/theme.schema.json
+# The look of the Twilight Princess template by LinSoraK.
+background: "#000000"
+font: { file: fonts/carena-regular.otf, size: 15, color: "#FFFFFF" }
+
+item:
+  size: 65
+  missing: { opacity: 0.4, grayscale: true }
+  max_color: "#FFC832"
+  text: { file: fonts/bohemian-soul.otf, size: 18 }
+  mark: { file: fonts/carena-regular.otf, size: 15, color: "#FFFFFF" }
+
+styles:
+  counter: { font: { file: fonts/visitor1.ttf, size: 18 } }
+  go-mode: { glow: glow }

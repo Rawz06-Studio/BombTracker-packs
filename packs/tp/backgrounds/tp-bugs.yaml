@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/Rawz06-Studio/BombTracker/main/schemas/background.schema.json
+# The bugs page of the Twilight Princess template by LinSoraK.
+image: tp-bugs-background
+size: 474x628
+slots:
+  ant-male:              { x: 103, y: 125, size: 65 }
+  ant-female:            { x: 173, y: 125, size: 65 }
+  mantis-male:           { x: 103, y: 198, size: 65 }
+  mantis-female:         { x: 179, y: 198, size: 65 }
+  butterfly-male:        { x: 103, y: 271, size: 65 }
+  butterfly-female:      { x: 173, y: 271, size: 65 }
+  phasmid-male:          { x: 103, y: 344, size: 65 }
+  phasmid-female:        { x: 173, y: 344, size: 65 }
+  dayfly-male:           { x: 103, y: 417, size: 65 }
+  dayfly-female:         { x: 173, y: 417, size: 65 }
+  stag-beetle-male:      { x: 103, y: 490, size: 65 }
+  stag-beetle-female:    { x: 173, y: 490, size: 65 }
+  ladybug-male:          { x: 243, y: 125, size: 65 }
+  ladybug-female:        { x: 312, y: 125, size: 65 }
+  grasshopper-male:      { x: 243, y: 198, size: 65 }
+  grasshopper-female:    { x: 312, y: 198, size: 65 }
+  beetle-male:           { x: 243, y: 271, size: 65 }
+  beetle-female:         { x: 312, y: 271, size: 65 }
+  pill-bug-male:         { x: 243, y: 344, size: 65 }
+  pill-bug-female:       { x: 312, y: 344, size: 65 }
+  snail-male:            { x: 243, y: 417, size: 65 }
+  snail-female:          { x: 312, y: 417, size: 65 }
+  dragonfly-male:        { x: 243, y: 490, size: 65 }
+  dragonfly-female:      { x: 312, y: 490, size: 65 }

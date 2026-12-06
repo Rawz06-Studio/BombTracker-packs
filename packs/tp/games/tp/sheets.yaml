@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/Rawz06-Studio/BombTracker/main/schemas/game-file.schema.json
+# The items of the Twilight Princess template by LinSoraK: one sheet of 65x65 cells.
+sheets:
+  items:
+    file: images/items-tp.png
+    cell: 65x65
+    names:
+      - [fishing-rod, coral-earring, slingshot, lantern, gale-boomerang, bomb, iron-boots, heros-bow, clawshot, double-clawshot]
+      - [spinner, water-bomb, ball-and-chain, dominion-rod, dominion-rod-charged, hawkeye, renados-letter, invoice, wooden-statue, ilias-charm]
+      - [_, bottle, _, _, _, _, _, _, _, _]
+      - [_, _, _, _, bomb-bag, giant-bomb-bag, _, _, poe-scent, reekfish-scent]
+      - [medicine-scent, hidden-skills, ancient-sky-book, go-mode, _, poe-souls, wooden-sword, ordon-sword, master-sword, light-sword]
+      - [ordon-shield, wooden-shield, hylian-shield, heros-clothes, zora-armor, magic-armor, memo, small-key, shadow-crystal, wallet]
+      - [big-wallet, giant-wallet, vessel-of-light, vessel-of-light-2, vessel-of-light-3, golden-wolf, bugs-box, ant-male, ant-female, mantis-male]
+      - [butterfly-male, butterfly-female, phasmid-male, phasmid-female, dayfly-male, dayfly-female, stag-beetle-male, stag-beetle-female, ladybug-male, ladybug-female]
+      - [grasshopper-male, grasshopper-female, beetle-male, beetle-female, pill-bug-male, pill-bug-female, snail-male, snail-female, dragonfly-male, dragonfly-female]
+      - [_, mantis-female, dungeon-reward, fused-shadow, mirror-shard, gate-keys, desert-key, desert-and-gate-keys, keys-box, boss-key]
+      - [mine-key-shard-1, mine-key-shard-2, _, mine-boss-key, ordon-goat-cheese, ordon-pumpkin, bedroom-key, _, _, _]
+
+  # Images of the Compact TP tracker by ZorroDisco, only for items the
+  # template's sheet does not draw: an item has one image for the whole pack.
+  compact:
+    file: images/items-tp-compact.png
+    cell: 45x45
+    names:
+      - [_, _, _, _, _, _, _, _]
+      - [_, _, _, _, _, _, _, _]
+      - [_, _, _, _, _, _, _, _]
+      - [_, _, _, _, _, _, _, _]
+      - [_, _, _, _, _, _, _, _]
+      - [_, _, _, _, _, _, _, _]
+      - [coro-key, _, _, _, _, _, _, _]
+      - [mirror-shard-1, mirror-shard-2, mirror-shard-3, mirror-shard-4, _, _, _, _]
