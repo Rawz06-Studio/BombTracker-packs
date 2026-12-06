@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/Rawz06-Studio/BombTracker/main/schemas/theme.schema.json
+# The pause menu of the 2026 remake: dark leather and gold.
+background: "#1A100A"
+font: { file: fonts/outfit-bold.ttf, size: 12, color: "#F4ECDC" }
+
+item:
+  size: 35
+  missing: { opacity: 0.35, grayscale: true }
+  max_color: "#7CE36B"
+  rendering: smooth
+  text: { file: fonts/outfit-bold.ttf, size: 13 }
+  mark: { file: fonts/outfit-bold.ttf, size: 10, color: "#F4ECDC" }
+
+styles:
+  counter: { font: { file: fonts/outfit-bold.ttf, size: 15 } }
+  go-mode: { glow: glow }
