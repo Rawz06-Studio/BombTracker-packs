@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/Rawz06-Studio/BombTracker/main/schemas/game-file.schema.json
+# Items that only the Compact TP layout (pack `tp-compact`) shows: they are
+# part of the game, so they stay here.
+items:
+  sword:
+    name: Sword
+    image: wooden-sword
+    steps:
+      - { name: Wooden Sword, image: wooden-sword }
+      - { name: Ordon Sword, image: ordon-sword }
+      - { name: Master Sword, image: master-sword }
+      - { name: Light Sword, image: light-sword }
+  shield:
+    name: Shield
+    image: ordon-shield
+    steps:
+      - { name: Ordon Shield, image: ordon-shield }
+      - { name: Hylian Shield, image: hylian-shield }
+  wooden-statue: Wooden Statue
+  coro-key: Coro Key
+  mirror-shard-1:
+    name: Mirror Shard 1
+    marks: { dungeon: shard-dungeons }
+  mirror-shard-2:
+    name: Mirror Shard 2
+    marks: { dungeon: shard-dungeons }
+  mirror-shard-3:
+    name: Mirror Shard 3
+    marks: { dungeon: shard-dungeons }
+  mirror-shard-4:
+    name: Mirror Shard 4
+    marks: { dungeon: shard-dungeons }

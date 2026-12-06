@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/Rawz06-Studio/BombTracker/main/schemas/pack.schema.json
+id: tp
+name: Twilight Princess
+version: 1.0.0
+tracker: "0.17"
+authors: [RawZ06, LinSoraK]
+description: Twilight Princess Randomizer. The game and the Twilight Princess template of LinSoTracker, with keys and bugs.
+
+games: [tp]
+layouts: [tp, keys, bugs]
+presets: [tp, tp-keys]
+illustration: illustration

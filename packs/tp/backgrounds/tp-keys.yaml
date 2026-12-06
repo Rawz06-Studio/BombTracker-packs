@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/Rawz06-Studio/BombTracker/main/schemas/background.schema.json
+# The keys page of the Twilight Princess template by LinSoraK.
+image: tp-keys-background
+size: 474x628
+slots:
+  forest-small-keys:     { x: 91, y: 147, size: 65 }
+  forest-boss-key:       { x: 161, y: 147, size: 65 }
+  mine-small-keys:       { x: 245, y: 147, size: 65 }
+  mine-key-shards:       { x: 314, y: 147, size: 65 }
+  lakebed-small-keys:    { x: 91, y: 231, size: 65 }
+  lakebed-boss-key:      { x: 161, y: 231, size: 65 }
+  grounds-small-keys:    { x: 245, y: 231, size: 65 }
+  grounds-boss-key:      { x: 314, y: 231, size: 65 }
+  ruins-small-keys:      { x: 91, y: 313, size: 65 }
+  ruins-bedroom-key:     { x: 161, y: 313, size: 65 }
+  ordon-pumpkin:         { x: 91, y: 397, size: 65 }
+  ordon-goat-cheese:     { x: 161, y: 397, size: 65 }
+  time-small-keys:       { x: 245, y: 313, size: 65 }
+  time-boss-key:         { x: 314, y: 313, size: 65 }
+  sky-small-keys:        { x: 245, y: 397, size: 65 }
+  sky-boss-key:          { x: 314, y: 397, size: 65 }
+  twilight-small-keys:   { x: 91, y: 480, size: 65 }
+  twilight-boss-key:     { x: 161, y: 480, size: 65 }
+  castle-small-keys:     { x: 245, y: 480, size: 65 }
+  castle-boss-key:       { x: 314, y: 480, size: 65 }

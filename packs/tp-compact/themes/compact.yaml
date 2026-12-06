@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/Rawz06-Studio/BombTracker/main/schemas/theme.schema.json
+# The look of the Compact TP tracker by ZorroDisco.
+background: "#3D2E21"
+font: { file: fonts/outfit-bold.ttf, size: 13, color: "#FFFFFF" }
+
+item:
+  size: 40
+  missing: { opacity: 0.4, grayscale: true }
+  max_color: "#FFC832"
+  text: { file: fonts/visitor1.ttf, size: 12 }
+  mark: { file: fonts/outfit-bold.ttf, size: 11, color: "#FFFFFF" }
+
+styles:
+  counter: { font: { file: fonts/visitor1.ttf, size: 12 } }

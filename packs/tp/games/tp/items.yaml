@@ -1,0 +1,191 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/Rawz06-Studio/BombTracker/main/schemas/game-file.schema.json
+# Images come from the `items` sheet (sheets.yaml), by the item's name or `image:`.
+items:
+  fishing-rod:
+    name: Fishing Rod
+    steps:
+      - { name: Fishing Rod }
+      - { name: Coral Earring, image: coral-earring }
+  slingshot: Slingshot
+  lantern: Lantern
+  gale-boomerang: Gale Boomerang
+  bottle:
+    name: Bottles
+    image: bottle
+    counter: { max: 4 }
+  bomb: Bombs
+  iron-boots: Iron Boots
+  heros-bow:
+    name: Hero's Bow
+    steps:
+      - { name: Hero's Bow, text: "30" }
+      - { name: Hero's Bow, text: "60" }
+      - { name: Hero's Bow, text: "100" }
+  clawshot:
+    name: Clawshot
+    steps:
+      - { name: Clawshot }
+      - { name: Double Clawshots, image: double-clawshot }
+  spinner: Spinner
+  water-bomb: Water Bombs
+  ball-and-chain: Ball and Chain
+  dominion-rod:
+    name: Dominion Rod
+    steps:
+      - { name: Dominion Rod }
+      - { name: Dominion Rod (charged), image: dominion-rod-charged }
+  hawkeye: Hawkeye
+  renados-letter:
+    name: Renado's Letter
+    steps:
+      - { name: Renado's Letter }
+      - { name: Invoice, image: invoice }
+      - { name: Wooden Statue, image: wooden-statue }
+      - { name: Ilia's Charm, image: ilias-charm }
+  bomb-bag:
+    name: Bomb Bags
+    counter: { max: 3 }
+  giant-bomb-bag: Giant Bomb Bag
+  poe-scent:
+    name: Poe Scent
+    marks: { label: { values: [{ id: poe, label: Poe }], show: { at: down, shift: { down: 2 } } } }
+  reekfish-scent:
+    name: Reekfish Scent
+    marks: { label: { values: [{ id: reekfish, label: Reekfish }], show: { at: down, shift: { down: 2 } } } }
+  medicine-scent:
+    name: Medicine Scent
+    marks: { label: { values: [{ id: medicine, label: Medicine }], show: { at: down, shift: { down: 2 } } } }
+  aurus-memo:
+    name: Auru's Memo
+    image: memo
+    marks: { label: { values: [{ id: auru, label: Auru }], show: { at: down, shift: { down: 2 } } } }
+  asheis-sketch:
+    name: Ashei's Sketch
+    image: memo
+    marks: { label: { values: [{ id: ashei, label: Ashei }], show: { at: down, shift: { down: 2 } } } }
+  vessel-of-light:
+    name: Vessel of Light
+    steps:
+      - { name: Vessel of Light }
+      - { name: Vessel of Light II, image: vessel-of-light-2 }
+      - { name: Vessel of Light III, image: vessel-of-light-3 }
+  golden-wolf:
+    name: Golden Wolf
+    counter: { max: 7 }
+  hidden-skills:
+    name: Hidden Skills
+    counter: { max: 7 }
+  ancient-sky-book:
+    name: Ancient Sky Book
+    steps:
+      - { name: Ancient Sky Book I, text: "1" }
+      - { name: Ancient Sky Book II, text: "2" }
+      - { name: Ancient Sky Book III, text: "3" }
+      - { name: Ancient Sky Book IV, text: "4" }
+      - { name: Ancient Sky Book V, text: "5" }
+      - { name: Ancient Sky Book VI, text: "6" }
+  poe-souls:
+    name: Poe Souls
+    counter: { max: 60 }
+  ordon-shield:
+    name: Ordon Shield
+    steps:
+      - { name: Ordon Shield }
+      - { name: Wooden Shield, image: wooden-shield }
+  hylian-shield: Hylian Shield
+  wooden-sword:
+    name: Wooden Sword
+    steps:
+      - { name: Wooden Sword }
+      - { name: Ordon Sword, image: ordon-sword }
+  master-sword:
+    name: Master Sword
+    steps:
+      - { name: Master Sword }
+      - { name: Light Sword, image: light-sword }
+  desert-key:
+    name: Desert Keys
+    text: { at: down, shift: { down: 2 }, font_size: 14 }
+    steps:
+      - { name: Gerudo Desert Key, text: Desert }
+      - { name: Gate Keys, image: gate-keys, text: Gate }
+      - { name: Desert and Gate Keys, image: desert-and-gate-keys, text: D&G }
+  shadow-crystal: Shadow Crystal
+  wallet:
+    name: Wallet
+    text: { at: down, shift: { down: 2 } }
+    steps:
+      - { name: Wallet, text: "300" }
+      - { name: Big Wallet, image: big-wallet, text: "600" }
+      - { name: Giant Wallet, image: giant-wallet, text: "1000" }
+  heros-clothes: Hero's Clothes
+  zora-armor: Zora Armor
+  magic-armor: Magic Armor
+  go-mode: Go Mode
+
+  # Dungeon rewards: unknown, then a Fused Shadow or a Mirror Shard, since the
+  # randomizer can shuffle them. The dungeon's name stays under the reward.
+  forest-reward:
+    name: Forest Temple Reward
+    image: dungeon-reward
+    marks: { dungeon: { values: [{ id: forest, label: Forest }], show: { at: down, shift: { down: 2 }, font_size: 14 } } }
+    steps:
+      - { name: Unknown Reward, image: dungeon-reward }
+      - { name: Fused Shadow, image: fused-shadow }
+      - { name: Mirror Shard, image: mirror-shard }
+  mine-reward:
+    name: Goron Mines Reward
+    image: dungeon-reward
+    marks: { dungeon: { values: [{ id: mine, label: Mine }], show: { at: down, shift: { down: 2 }, font_size: 14 } } }
+    steps:
+      - { name: Unknown Reward, image: dungeon-reward }
+      - { name: Fused Shadow, image: fused-shadow }
+      - { name: Mirror Shard, image: mirror-shard }
+  lakebed-reward:
+    name: Lakebed Temple Reward
+    image: dungeon-reward
+    marks: { dungeon: { values: [{ id: lakebed, label: Lakebed }], show: { at: down, shift: { down: 2 }, font_size: 14 } } }
+    steps:
+      - { name: Unknown Reward, image: dungeon-reward }
+      - { name: Fused Shadow, image: fused-shadow }
+      - { name: Mirror Shard, image: mirror-shard }
+  grounds-reward:
+    name: Arbiter's Grounds Reward
+    image: dungeon-reward
+    marks: { dungeon: { values: [{ id: grounds, label: Grounds }], show: { at: down, shift: { down: 2 }, font_size: 14 } } }
+    steps:
+      - { name: Unknown Reward, image: dungeon-reward }
+      - { name: Fused Shadow, image: fused-shadow }
+      - { name: Mirror Shard, image: mirror-shard }
+  ruins-reward:
+    name: Snowpeak Ruins Reward
+    image: dungeon-reward
+    marks: { dungeon: { values: [{ id: ruins, label: Ruins }], show: { at: down, shift: { down: 2 }, font_size: 14 } } }
+    steps:
+      - { name: Unknown Reward, image: dungeon-reward }
+      - { name: Fused Shadow, image: fused-shadow }
+      - { name: Mirror Shard, image: mirror-shard }
+  time-reward:
+    name: Temple of Time Reward
+    image: dungeon-reward
+    marks: { dungeon: { values: [{ id: time, label: Time }], show: { at: down, shift: { down: 2 }, font_size: 14 } } }
+    steps:
+      - { name: Unknown Reward, image: dungeon-reward }
+      - { name: Fused Shadow, image: fused-shadow }
+      - { name: Mirror Shard, image: mirror-shard }
+  sky-reward:
+    name: City in the Sky Reward
+    image: dungeon-reward
+    marks: { dungeon: { values: [{ id: sky, label: Sky }], show: { at: down, shift: { down: 2 }, font_size: 14 } } }
+    steps:
+      - { name: Unknown Reward, image: dungeon-reward }
+      - { name: Fused Shadow, image: fused-shadow }
+      - { name: Mirror Shard, image: mirror-shard }
+  twilight-reward:
+    name: Palace of Twilight Reward
+    image: dungeon-reward
+    marks: { dungeon: { values: [{ id: twilight, label: Twilight }], show: { at: down, shift: { down: 2 }, font_size: 14 } } }
+    steps:
+      - { name: Unknown Reward, image: dungeon-reward }
+      - { name: Fused Shadow, image: fused-shadow }
+      - { name: Mirror Shard, image: mirror-shard }

@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/Rawz06-Studio/BombTracker/main/schemas/layout.schema.json
+# The golden bugs page of the template by LinSoraK.
+name: Golden Bugs
+game: tp
+theme: tp
+background: tp-bugs
+
+place:
+  - ant-male
+  - ant-female
+  - mantis-male
+  - mantis-female
+  - butterfly-male
+  - butterfly-female
+  - phasmid-male
+  - phasmid-female
+  - dayfly-male
+  - dayfly-female
+  - stag-beetle-male
+  - stag-beetle-female
+  - ladybug-male
+  - ladybug-female
+  - grasshopper-male
+  - grasshopper-female
+  - beetle-male
+  - beetle-female
+  - pill-bug-male
+  - pill-bug-female
+  - snail-male
+  - snail-female
+  - dragonfly-male
+  - dragonfly-female

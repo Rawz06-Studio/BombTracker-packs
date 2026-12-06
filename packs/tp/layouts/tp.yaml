@@ -1,0 +1,115 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/Rawz06-Studio/BombTracker/main/schemas/layout.schema.json
+# The Twilight Princess template by LinSoraK: every item in its slot of the frame.
+# The keys and the golden bugs open in a popup, as in LinSoTracker.
+name: Twilight Princess
+game: tp
+theme: tp
+background: tp
+
+place:
+  - fishing-rod
+  - slingshot
+  - lantern
+  - gale-boomerang
+  - { item: bottle, style: counter }
+  - bomb
+  - iron-boots
+  - heros-bow
+  - clawshot
+  - spinner
+  - water-bomb
+  - ball-and-chain
+  - dominion-rod
+  - hawkeye
+  - renados-letter
+  - { item: bomb-bag, style: counter }
+  - giant-bomb-bag
+  - poe-scent
+  - reekfish-scent
+  - medicine-scent
+  - vessel-of-light
+  - { item: golden-wolf, style: counter }
+  - { item: hidden-skills, style: counter }
+  - ancient-sky-book
+  - { item: poe-souls, style: counter }
+  - ordon-shield
+  - hylian-shield
+  - wooden-sword
+  - master-sword
+  - aurus-memo
+  - asheis-sketch
+  - desert-key
+  - shadow-crystal
+  - wallet
+  - heros-clothes
+  - zora-armor
+  - magic-armor
+  - forest-reward
+  - mine-reward
+  - lakebed-reward
+  - grounds-reward
+  - ruins-reward
+  - time-reward
+  - sky-reward
+  - twilight-reward
+  - { item: go-mode, style: go-mode }
+  - slot: keys-box
+    content:
+      - popup:
+          trigger: keys-box
+          content:
+            - grid:
+                columns: 4
+                items:
+                  - forest-small-keys
+                  - forest-boss-key
+                  - mine-small-keys
+                  - mine-key-shards
+                  - lakebed-small-keys
+                  - lakebed-boss-key
+                  - grounds-small-keys
+                  - grounds-boss-key
+                  - ruins-small-keys
+                  - ruins-bedroom-key
+                  - ordon-pumpkin
+                  - ordon-goat-cheese
+                  - time-small-keys
+                  - time-boss-key
+                  - sky-small-keys
+                  - sky-boss-key
+                  - twilight-small-keys
+                  - twilight-boss-key
+                  - castle-small-keys
+                  - castle-boss-key
+  - slot: bugs-box
+    content:
+      - popup:
+          trigger: bugs-box
+          content:
+            - grid:
+                columns: 6
+                items:
+                  - ant-male
+                  - ant-female
+                  - mantis-male
+                  - mantis-female
+                  - butterfly-male
+                  - butterfly-female
+                  - phasmid-male
+                  - phasmid-female
+                  - dayfly-male
+                  - dayfly-female
+                  - stag-beetle-male
+                  - stag-beetle-female
+                  - ladybug-male
+                  - ladybug-female
+                  - grasshopper-male
+                  - grasshopper-female
+                  - beetle-male
+                  - beetle-female
+                  - pill-bug-male
+                  - pill-bug-female
+                  - snail-male
+                  - snail-female
+                  - dragonfly-male
+                  - dragonfly-female

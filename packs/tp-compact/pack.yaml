@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/Rawz06-Studio/BombTracker/main/schemas/pack.schema.json
+id: tp-compact
+name: TP Compact
+version: 1.0.0
+tracker: "0.17"
+authors: [RawZ06, ZorroDisco]
+description: The Compact Twilight Princess tracker of the restreams, by ZorroDisco.
+requires:
+  tp: ">= 1.0"
+
+layouts: [tp-compact]
+presets: [tp-compact]
+illustration: illustration

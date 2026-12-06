@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/Rawz06-Studio/BombTracker/main/schemas/background.schema.json
+# The Compact TP tracker by ZorroDisco, and where each item goes.
+image: tp-compact-background
+size: 330x220
+slots:
+  fishing-rod:      { x: 125, y: 5, size: 40 }
+  slingshot:        { x: 125, y: 50, size: 40 }
+  lantern:          { x: 125, y: 95, size: 40 }
+  gale-boomerang:   { x: 175, y: 5, size: 40 }
+  iron-boots:       { x: 275, y: 5, size: 40 }
+  heros-bow:        { x: 225, y: 5, size: 40 }
+  bomb-bag:         { x: 175, y: 50, size: 40 }
+  clawshot:         { x: 225, y: 50, size: 40 }
+  spinner:          { x: 225, y: 95, size: 40 }
+  ball-and-chain:   { x: 175, y: 95, size: 40 }
+  dominion-rod:     { x: 275, y: 50, size: 40 }
+  ancient-sky-book: { x: 275, y: 95, size: 40 }
+  poe-souls:        { x: 70, y: 135, size: 40 }
+  wooden-statue:    { x: 35, y: 135, size: 40 }
+  sword:            { x: 5, y: 10, size: 40 }
+  zora-armor:       { x: 5, y: 65, size: 40 }
+  magic-armor:      { x: 47, y: 65, size: 40 }
+  shield:           { x: 47, y: 10, size: 40 }
+  wallet:           { x: 0, y: 135, size: 40 }
+  aurus-memo:       { x: 70, y: 175, size: 40 }
+  asheis-sketch:    { x: 35, y: 175, size: 40 }
+  coro-key:         { x: 0, y: 178, size: 40 }
+  mirror-shard-1:   { x: 125, y: 160, size: 40 }
+  mirror-shard-2:   { x: 175, y: 160, size: 40 }
+  mirror-shard-3:   { x: 225, y: 160, size: 40 }
+  mirror-shard-4:   { x: 275, y: 160, size: 40 }
