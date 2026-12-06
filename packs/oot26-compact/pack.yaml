@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/Rawz06-Studio/BombTracker/main/schemas/pack.schema.json
 id: oot26-compact
 name: OoT26 Compact
-version: 1.0.0
+version: 1.0.1
 tracker: "0.17"
 authors: [RawZ06, ZorroDisco]
 description: The Compact tracker of the restreams, in brown, with the items of the 2026 remake of Ocarina of Time.

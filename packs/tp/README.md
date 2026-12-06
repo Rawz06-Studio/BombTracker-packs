@@ -18,8 +18,14 @@ The images and fonts come from the template:
 - `games/tp/images/items-tp.png`: the sheet of every item;
 - `games/tp/images/items-tp-compact.png`: the sheet of the Compact TP tracker
   by ZorroDisco, for the items only the `tp-compact` pack shows;
-- `fonts/bohemian-soul.otf`, `fonts/carena-regular.otf`, `fonts/visitor1.ttf`.
-  Their licences are still to check before 1.0.
+- `fonts/bohemian-soul.otf`, `fonts/carena-regular.otf`, `fonts/visitor1.ttf`:
+  `fonts/README.md` gives their licences.
 
 Key counts and dungeon rewards follow the template: check them against the
 randomizer version used in races.
+
+## Licence
+
+The files of this pack are under [CC0 1.0](../../LICENSE), except the game
+images, which belong to Nintendo, and the fonts, which keep their own
+licence. See the [store README](../../README.md#licence-and-credits).

@@ -12,3 +12,9 @@ images.
 
 `fonts/outfit-bold.ttf` is [Outfit](https://github.com/Outfitio/Outfit-Fonts),
 under the SIL Open Font License 1.1.
+
+## Licence
+
+The files of this pack are under [CC0 1.0](../../LICENSE), except the game
+images, which belong to Nintendo, and the fonts, which keep their own
+licence. See the [store README](../../README.md#licence-and-credits).
