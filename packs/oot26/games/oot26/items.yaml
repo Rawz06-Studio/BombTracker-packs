@@ -194,19 +194,21 @@ items:
   gold-skulltula:
     name: Gold Skulltula Tokens
     text: { at: center, shift: { right: 35 } }
-    counter: { max: 100 }
+    counter: { max: 100, show_zero: true }
   magic:
     name: Magic Meter
     steps:
       - { name: Magic Meter }
       - { name: Double Magic, image: double-magic }
+  # Link starts with the 200 rupee wallet; two upgrades follow.
   wallet:
     name: Wallet
     text: { at: down }
+    default: 1
     steps:
-      - { name: Adult's Wallet, text: 200 }
-      - { name: Giant's Wallet, text: 500, image: giant-wallet }
-      - { name: Tycoon's Wallet, text: 999, image: tycoon-wallet }
+      - { name: Wallet, text: 200 }
+      - { name: Adult's Wallet, text: 500, image: adult-wallet }
+      - { name: Giant's Wallet, text: 1000, image: giant-wallet }
   gerudo-card: Gerudo Membership Card
   stone-of-agony: Stone of Agony
   scale:
