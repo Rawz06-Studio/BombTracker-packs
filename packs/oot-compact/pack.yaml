@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/Rawz06-Studio/BombTracker/main/schemas/pack.schema.json
 id: oot-compact
 name: OoT Compact
-version: 1.0.0
+version: 1.0.1
 tracker: "0.19"
 authors: [RawZ06]
 description: The Compact trackers of LinSoTracker, for streams and restreams.

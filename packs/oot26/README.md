@@ -25,3 +25,9 @@ under the SIL Open Font License 1.1.
 The items, hint regions and locations follow the N64 randomizer: check them
 against the randomizer of the remake once it exists. Dungeon keys are not in
 the pack yet.
+
+## Licence
+
+The files of this pack are under [CC0 1.0](../../LICENSE), except the game
+images, which belong to Nintendo, and the fonts, which keep their own
+licence. See the [store README](../../README.md#licence-and-credits).

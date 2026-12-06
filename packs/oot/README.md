@@ -13,3 +13,9 @@ so that it can change without a new version of the app. `images/README.md` and
 
 Key counts, hint regions and locations follow the randomizer: check them
 against the version used in races.
+
+## Licence
+
+The files of this pack are under [CC0 1.0](../../LICENSE), except the game
+images, which belong to Nintendo, and the fonts, which keep their own
+licence. See the [store README](../../README.md#licence-and-credits).
