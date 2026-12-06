@@ -1,0 +1,93 @@
+# Checks every pack of a pull request, and publishes the store on GitHub
+# Pages once it is merged (BombTracker docs/06-architecture.md §8).
+name: Store
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: store-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Check the packs
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          path: registry
+          fetch-depth: 0
+      # The app's own packs: the store's packs may need them.
+      - uses: actions/checkout@v7
+        with:
+          repository: Rawz06-Studio/BombTracker
+          path: bombtracker
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: bombtracker
+      - name: Build the pack tool
+        working-directory: bombtracker
+        run: cargo build --release --locked -p tracker-cli
+      - name: Validate every pack with the app's packs
+        run: |
+          shopt -s nullglob
+          packs=(registry/packs/*/)
+          if [ ${#packs[@]} -eq 0 ]; then
+            echo "No pack yet."
+            exit 0
+          fi
+          bombtracker/target/release/tracker validate "${packs[@]}" bombtracker/packs/*/
+      - name: A changed pack has a new version
+        if: github.event_name == 'pull_request'
+        working-directory: registry
+        run: |
+          base="origin/${{ github.base_ref }}"
+          failed=0
+          for pack in $(git diff --name-only "$base"...HEAD -- packs | cut -d/ -f2 | sort -u); do
+            [ -f "packs/$pack/pack.yaml" ] || continue
+            git cat-file -e "$base:packs/$pack/pack.yaml" 2>/dev/null || continue
+            before=$(git show "$base:packs/$pack/pack.yaml" | grep -E '^version:' | awk '{print $2}')
+            after=$(grep -E '^version:' "packs/$pack/pack.yaml" | awk '{print $2}')
+            if [ "$before" = "$after" ]; then
+              echo "::error file=packs/$pack/pack.yaml::$pack changed but keeps version $after: raise it, a published version never changes."
+              failed=1
+            fi
+          done
+          exit $failed
+      - name: Build the store
+        run: |
+          shopt -s nullglob
+          mkdir -p site
+          packs=(registry/packs/*/)
+          if [ ${#packs[@]} -eq 0 ]; then
+            echo '{"format":1,"packs":[]}' > site/index.json
+          else
+            bombtracker/target/release/tracker index site "${packs[@]}" --with bombtracker/packs/*/
+          fi
+          touch site/.nojekyll
+      - uses: actions/upload-pages-artifact@v4
+        if: github.event_name != 'pull_request'
+        with:
+          path: site
+
+  publish:
+    name: Publish on GitHub Pages
+    if: github.event_name != 'pull_request'
+    needs: check
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
