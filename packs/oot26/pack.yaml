@@ -1,8 +1,8 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/Rawz06-Studio/BombTracker/main/schemas/pack.schema.json
 id: oot26
 name: OoT26
-version: 1.0.0
-tracker: "0.17"
+version: 1.1.0
+tracker: "0.19"
 authors: [RawZ06]
 description: The 2026 remake of Ocarina of Time. The game and a classic tracker drawn from its pause menu.
 
